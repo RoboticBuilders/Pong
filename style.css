@@ -1,0 +1,21 @@
+body {
+  background: #222;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+#game-container {
+  box-shadow: 0 0 20px #000;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+#pong {
+  background: #111;
+  display: block;
+  border-radius: 10px;
+}
